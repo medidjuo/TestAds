@@ -1,20 +1,21 @@
 {
          "our_ads1_activation":"true",
-    "our_ads1_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/main/BarbyGranny-Ads.png",
-    "our_ads1_link_url":"https://apps.apple.com/us/app/scary-horror-granny-barby/id6504364933",
+    "our_ads1_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/BarbyGranny-Ads.png",
+    "our_ads1_link_url":"https://apps.apple.com/ma/app/scary-horror-granny-barby/id6504364933",
+         
+         "our_ads2_activation":"false",
+    "our_ads2_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/police%20icon%20ad.png",
+    "our_ads2_link_url":"https://apps.apple.com/us/app/police-car-crush-simulator/id6538723994",
 
-    "our_ads2_activation":"true",
-    "our_ads2_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/main/barby%20granny.png",
-    "our_ads2_link_url":"https://apps.apple.com/us/app/scary-horror-granny-barby/id6504364933",
+    "our_ads3_activation":"false",
+    "our_ads3_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/police%20car%20icon%202%20ad.png",
+    "our_ads3_link_url":"https://apps.apple.com/us/app/police-car-crush-simulator/id6538723994",
 
-    "our_ads3_activation":"true",
-    "our_ads3_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/GrannyPolice%20ads1.png",
-    "our_ads3_link_url":"https://apps.apple.com/us/app/scary-horror-granny-barby/id6504364933",
+    "our_ads_inter_activation":"false",
+    "our_ads_inter_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/police%20car%20inter%20ad.png",
+    "our_ads_inter_link_url":"https://apps.apple.com/us/app/police-car-crush-simulator/id6538723994",
 
-    "our_ads_inter_activation":"true",
-    "our_ads_inter_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/Sponge%20NativeAds.png",
-    "our_ads_inter_link_url":"https://apps.apple.com/us/app/scary-horror-granny-barby/id6504364933",
-
+         
   "admob_app_id": "",
   "admob_banner": "",
   "admob_interstitial": "",
